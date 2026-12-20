@@ -1,0 +1,43 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Project {
+  id            String   @id @default(cuid())
+  slug          String   @unique
+  titleEn       String
+  titleAr       String   @default("")
+  summaryEn     String
+  summaryAr     String   @default("")
+  highlightsEn  String[] @default([])
+  highlightsAr  String[] @default([])
+  tech          String[] @default([])
+  category      String   @default("Full Stack")
+  liveUrl       String?
+  repoUrl       String?
+  imageUrl      String?
+  image         Bytes?
+  imageType     String?
+  featured      Boolean  @default(false)
+  published     Boolean  @default(true)
+  order         Int      @default(0)
+  createdAt     DateTime @default(now())
+  updatedAt     DateTime @updatedAt
+
+  @@index([published, order])
+}
+
+model Message {
+  id        String   @id @default(cuid())
+  name      String
+  email     String
+  subject   String   @default("")
+  body      String
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
