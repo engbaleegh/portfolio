@@ -2,6 +2,8 @@
 
 # Baleegh Al-Soriehy — Portfolio
 
+**Live:** https://baleegh-amber.vercel.app
+
 A bilingual (English / العربية) animated portfolio with a hidden owner dashboard for managing projects and reading contact messages.
 
 **Stack:** Next.js 16 (App Router, Cache Components, Server Actions) · React 19 · TypeScript · Tailwind CSS 4 · Motion · Prisma 7 · PostgreSQL (Neon) · Zod · jose
