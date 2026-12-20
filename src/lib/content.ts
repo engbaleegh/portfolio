@@ -3,7 +3,7 @@ export type Lang = "en" | "ar";
 type L = { en: string; ar: string };
 
 export const profile = {
-  name: { en: "Baleegh Al-Soriehy", ar: "بليغ الصريحي" } as L,
+  name: { en: "Baleegh Al-Soriehy", ar: "بليغ السريحي" } as L,
   shortName: { en: "Baleegh", ar: "بليغ" } as L,
   location: { en: "Riyadh, Saudi Arabia", ar: "الرياض، المملكة العربية السعودية" } as L,
   email: "baleegh243@gmail.com",
