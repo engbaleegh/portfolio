@@ -1,3 +1,5 @@
+<p align="center"><img src="public/logo-192.png" width="96" alt="logo"></p>
+
 # Baleegh Al-Soriehy — Portfolio
 
 A bilingual (English / العربية) animated portfolio with a hidden owner dashboard for managing projects and reading contact messages.
