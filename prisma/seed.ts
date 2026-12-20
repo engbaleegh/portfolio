@@ -54,6 +54,8 @@ const projects = [
 ];
 
 async function main() {
+  // Only seed an empty database, so projects you delete from the dashboard stay deleted.
+  if ((await db.project.count()) > 0) return console.log("Projects already exist, skipping seed");
   for (const p of projects) {
     await db.project.upsert({ where: { slug: p.slug }, update: {}, create: p });
   }
