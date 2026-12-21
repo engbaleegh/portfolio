@@ -13,8 +13,8 @@ export const profile = {
   github: "https://github.com/engbaleegh",
   cv: "/Baleegh-Al-Soriehy-CV.pdf",
   roles: {
-    en: ["Full Stack Developer", "Next.js Engineer", "E-commerce Builder", "TypeScript Enthusiast"],
-    ar: ["مطوّر Full Stack", "مهندس Next.js", "بانِي متاجر إلكترونية", "شغوف بـ TypeScript"],
+    en: ["Full Stack Developer", "Next.js Developer", "E-commerce Builder", "TypeScript Enthusiast"],
+    ar: ["مطوّر Full Stack", "مطوّر Next.js", "بانِي متاجر إلكترونية", "شغوف بـ TypeScript"],
   },
   summary: {
     en: "Full Stack Developer specializing in modern web applications with Next.js (App Router), React and TypeScript. I design solid databases with Prisma (PostgreSQL / MySQL), craft responsive interfaces with Tailwind CSS, and ship fast, SEO-friendly products that bring real value to users and businesses.",
