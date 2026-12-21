@@ -137,8 +137,8 @@ export const timeline = [
   },
   {
     period: null,
-    title: { en: "B.Sc. Electrical Engineering — Communications & Information Technology", ar: "بكالوريوس هندسة كهربائية — قسم الاتصالات وتقنية المعلومات" },
-    org: { en: "Ibb University, Yemen", ar: "جامعة إب، اليمن" },
+    title: { en: "Bachelor's Degree", ar: "بكالوريوس" },
+    org: { en: "Electrical Engineering — Communications & Information Technology", ar: "هندسة كهربائية — قسم الاتصالات وتقنية المعلومات" },
     points: {
       en: ["Strong engineering foundation in systems thinking, signals and problem solving."],
       ar: ["أساس هندسي قوي في التفكير المنظومي ومعالجة الإشارات وحل المشكلات."],

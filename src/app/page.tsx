@@ -27,7 +27,6 @@ export default async function Home() {
     email: `mailto:${profile.email}`,
     address: { "@type": "PostalAddress", addressCountry: "SA" },
     sameAs: [profile.linkedin, profile.github],
-    alumniOf: { "@type": "CollegeOrUniversity", name: "Ibb University" },
     knowsAbout: skillGroups.flatMap((g) => g.items),
   };
 
