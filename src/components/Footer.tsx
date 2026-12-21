@@ -1,6 +1,6 @@
 "use client";
 
-import { profile, ui } from "@/lib/content";
+import { profile } from "@/lib/content";
 import { useLang } from "./providers/lang";
 
 export function Footer() {
@@ -13,7 +13,6 @@ export function Footer() {
           <img src="/logo.svg" alt="" className="size-7" />
           <span>© {t(profile.name)}</span>
         </div>
-        <p>{t(ui.footer.rights)}</p>
       </div>
     </footer>
   );

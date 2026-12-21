@@ -28,7 +28,7 @@ export default function OgImage() {
         </div>
         <div style={{ fontSize: 84, fontWeight: 800, marginTop: 40, letterSpacing: -2 }}>Baleegh Al-Soriehy</div>
         <div style={{ fontSize: 38, marginTop: 16, color: "#a1a1b5" }}>Next.js · React · TypeScript · Prisma · PostgreSQL</div>
-        <div style={{ fontSize: 28, marginTop: 40, color: "#a78bfa" }}>Riyadh, Saudi Arabia — open to new opportunities</div>
+        <div style={{ fontSize: 28, marginTop: 40, color: "#a78bfa" }}>Saudi Arabia</div>
       </div>
     ),
     size,

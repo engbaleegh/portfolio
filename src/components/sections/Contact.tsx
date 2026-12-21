@@ -60,7 +60,7 @@ export function Contact() {
 
             <button
               disabled={pending}
-              className="group mt-6 inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-brand to-brand-2 px-6 py-4 font-semibold text-white transition hover:shadow-[0_0_40px_-8px] hover:shadow-brand disabled:opacity-60"
+              className="group mt-6 inline-flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-r from-brand to-brand-2 px-6 py-4 font-semibold text-[#fff] transition hover:shadow-[0_0_40px_-8px] hover:shadow-brand disabled:opacity-60"
             >
               {pending ? <Loader2 className="size-5 animate-spin" /> : <Send className="size-5 transition group-hover:translate-x-1 rtl:-scale-x-100" />}
               {pending ? t(ui.contact.sending) : t(ui.contact.send)}

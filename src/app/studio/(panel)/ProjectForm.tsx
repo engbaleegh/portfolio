@@ -155,7 +155,7 @@ export function ProjectForm({ project }: { project?: ProjectInput }) {
         {state?.error && <p className="rounded-2xl bg-rose-500/10 p-4 text-sm text-rose-300" dir="ltr">{state.error}</p>}
 
         <div className="flex gap-3">
-          <button disabled={pending || busy} className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-gradient-to-l from-brand to-brand-2 py-3.5 font-semibold disabled:opacity-60">
+          <button disabled={pending || busy} className="flex flex-1 items-center justify-center gap-2 rounded-2xl bg-gradient-to-l from-brand to-brand-2 py-3.5 font-semibold text-[#fff] disabled:opacity-60">
             {pending ? <Loader2 className="size-4 animate-spin" /> : <Save className="size-4" />} حفظ
           </button>
           <Link href="/studio" className="rounded-2xl border border-line px-6 py-3.5 text-mist hover:text-white">إلغاء</Link>

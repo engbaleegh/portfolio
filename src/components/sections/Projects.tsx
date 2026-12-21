@@ -21,7 +21,7 @@ function Cover({ p, className = "" }: { p: PublicProject; className?: string }) 
       style={{ background: `radial-gradient(circle at 30% 20%, hsl(${hue} 80% 60% / .55), transparent 55%), radial-gradient(circle at 80% 90%, hsl(${(hue + 120) % 360} 80% 55% / .45), transparent 50%), #0c0c16` }}
     >
       <div className="grid-bg absolute inset-0 opacity-60" />
-      <span dir="ltr" className="font-display relative px-6 text-center text-2xl font-bold text-white/90">{p.titleEn}</span>
+      <span dir="ltr" className="font-display relative px-6 text-center text-2xl font-bold text-[#fff]/90">{p.titleEn}</span>
     </div>
   );
 }
@@ -67,11 +67,11 @@ function TiltCard({ p, onOpen }: { p: PublicProject; onOpen: () => void }) {
         <Cover p={p} className="transition duration-700 group-hover:scale-105" />
         <div className="absolute inset-0 bg-gradient-to-t from-ink via-ink/20 to-transparent" />
         {p.featured && (
-          <span className="absolute top-4 start-4 inline-flex items-center gap-1 rounded-full bg-amber-400/90 px-3 py-1 text-xs font-bold text-ink">
-            <Star className="size-3 fill-ink" /> {t(ui.projects.featured)}
+          <span className="absolute top-4 start-4 inline-flex items-center gap-1 rounded-full bg-amber-400/90 px-3 py-1 text-xs font-bold text-[#06060b]">
+            <Star className="size-3 fill-[#06060b]" /> {t(ui.projects.featured)}
           </span>
         )}
-        <span className="absolute top-4 end-4 rounded-full border border-white/15 bg-black/40 px-3 py-1 text-xs backdrop-blur">{p.category}</span>
+        <span className="absolute top-4 end-4 rounded-full border border-[#fff]/15 bg-black/40 px-3 py-1 text-xs text-[#fff] backdrop-blur">{p.category}</span>
       </div>
       <div className="relative p-6">
         <h3 className="font-display mb-2 flex items-start justify-between gap-3 text-xl font-semibold">
@@ -125,7 +125,7 @@ function ProjectModal({ p, onClose }: { p: PublicProject; onClose: () => void })
         onClick={(e) => e.stopPropagation()}
         className="relative max-h-[92svh] w-full max-w-3xl overflow-y-auto rounded-t-3xl border border-line bg-ink-2 sm:rounded-3xl"
       >
-        <button onClick={onClose} aria-label={t(ui.projects.close)} className="absolute top-4 end-4 z-10 rounded-full bg-black/50 p-2 backdrop-blur transition hover:bg-white/20">
+        <button onClick={onClose} aria-label={t(ui.projects.close)} className="absolute top-4 end-4 z-10 rounded-full bg-black/50 p-2 text-[#fff] backdrop-blur transition hover:bg-black/70">
           <X className="size-5" />
         </button>
         <div className="aspect-[16/8]">
@@ -155,7 +155,7 @@ function ProjectModal({ p, onClose }: { p: PublicProject; onClose: () => void })
           </ul>
           <div className="flex flex-wrap gap-3">
             {p.liveUrl && (
-              <a href={p.liveUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-ink transition hover:bg-brand-2">
+              <a href={p.liveUrl} target="_blank" rel="noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-semibold text-ink transition hover:opacity-85">
                 <ExternalLink className="size-4" /> {t(ui.projects.live)}
               </a>
             )}

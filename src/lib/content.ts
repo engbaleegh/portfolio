@@ -5,9 +5,10 @@ type L = { en: string; ar: string };
 export const profile = {
   name: { en: "Baleegh Al-Soriehy", ar: "بليغ السريحي" } as L,
   shortName: { en: "Baleegh", ar: "بليغ" } as L,
-  location: { en: "Riyadh, Saudi Arabia", ar: "الرياض، المملكة العربية السعودية" } as L,
+  location: { en: "Saudi Arabia", ar: "المملكة العربية السعودية" } as L,
   email: "baleegh243@gmail.com",
   phone: "+966538293611",
+  whatsapp: "https://wa.me/966538293611",
   linkedin: "https://www.linkedin.com/in/engbaleegh",
   github: "https://github.com/engbaleegh",
   cv: "/Baleegh-Al-Soriehy-CV.pdf",
@@ -31,7 +32,6 @@ export const ui = {
   },
   hero: {
     hello: { en: "Hello, I'm", ar: "مرحباً، أنا" },
-    available: { en: "Available for new opportunities", ar: "متاح لفرص عمل جديدة" },
     ctaProjects: { en: "View my work", ar: "شاهد أعمالي" },
     ctaCv: { en: "Download CV", ar: "تحميل السيرة الذاتية" },
     scroll: { en: "Scroll", ar: "مرّر" },
@@ -80,9 +80,6 @@ export const ui = {
     sending: { en: "Sending…", ar: "جارٍ الإرسال…" },
     sent: { en: "Thanks! Your message has been sent.", ar: "شكراً! تم إرسال رسالتك." },
     error: { en: "Something went wrong. Please email me directly.", ar: "حدث خطأ. يرجى مراسلتي عبر البريد مباشرة." },
-  },
-  footer: {
-    rights: { en: "Built with Next.js, Prisma & a lot of coffee.", ar: "بُني بـ Next.js وPrisma والكثير من القهوة." },
   },
 } as const;
 
@@ -139,8 +136,8 @@ export const timeline = [
     kind: "work",
   },
   {
-    period: { en: "Graduated 2019", ar: "تخرجت 2019" },
-    title: { en: "B.Sc. Electrical Engineering — Communications", ar: "بكالوريوس هندسة كهربائية — قسم الاتصالات" },
+    period: null,
+    title: { en: "B.Sc. Electrical Engineering — Communications & Information Technology", ar: "بكالوريوس هندسة كهربائية — قسم الاتصالات وتقنية المعلومات" },
     org: { en: "Ibb University, Yemen", ar: "جامعة إب، اليمن" },
     points: {
       en: ["Strong engineering foundation in systems thinking, signals and problem solving."],

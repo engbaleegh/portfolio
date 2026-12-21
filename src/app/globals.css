@@ -35,12 +35,36 @@ html {
   scroll-behavior: smooth;
   color-scheme: dark;
 }
+
+/* Light mode: the palette is inverted through the theme variables, so every
+   white-on-dark utility (text-white, bg-white/5, border-line…) flips to dark-on-light. */
+html.light {
+  color-scheme: light;
+  --color-ink: #f6f6fb;
+  --color-ink-2: #ffffff;
+  --color-ink-3: #ececf4;
+  --color-white: #0b0b16;
+  --color-line: rgb(15 15 35 / 0.1);
+  --color-mist: #55556b;
+  --color-brand: #6a46ff;
+  --color-brand-2: #0891b2;
+  --color-brand-3: #db2777;
+}
+html.light .glass {
+  background: linear-gradient(180deg, rgb(255 255 255 / 0.85), rgb(255 255 255 / 0.6));
+  box-shadow: 0 10px 30px -12px rgb(30 20 80 / 0.12);
+}
+html.light .text-gradient {
+  background-image: linear-gradient(90deg, #6a46ff, #0891b2, #db2777, #6a46ff);
+}
+html.light .noise::before { opacity: 0.02; }
+html.light ::selection { color: #0b0b16; }
 html[dir="rtl"] body { font-family: var(--font-arabic), var(--font-inter), system-ui; }
 html[dir="rtl"] .font-display { font-family: var(--font-arabic), var(--font-space), system-ui; }
 
 body {
   background: var(--color-ink);
-  color: #ededf5;
+  color: color-mix(in oklab, var(--color-white) 92%, var(--color-ink));
   -webkit-font-smoothing: antialiased;
 }
 
@@ -57,8 +81,8 @@ body {
 
 .grid-bg {
   background-image:
-    linear-gradient(to right, rgb(255 255 255 / 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgb(255 255 255 / 0.04) 1px, transparent 1px);
+    linear-gradient(to right, color-mix(in oklab, var(--color-white) 4%, transparent) 1px, transparent 1px),
+    linear-gradient(to bottom, color-mix(in oklab, var(--color-white) 4%, transparent) 1px, transparent 1px);
   background-size: 56px 56px;
   mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
 }
@@ -74,7 +98,7 @@ body {
 }
 
 .glass {
-  background: linear-gradient(180deg, rgb(255 255 255 / 0.06), rgb(255 255 255 / 0.02));
+  background: linear-gradient(180deg, color-mix(in oklab, var(--color-white) 6%, transparent), color-mix(in oklab, var(--color-white) 2%, transparent));
   border: 1px solid var(--color-line);
   backdrop-filter: blur(14px);
 }

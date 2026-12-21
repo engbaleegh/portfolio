@@ -36,7 +36,7 @@ export function Experience() {
                       <h3 className="font-display text-2xl font-semibold">{t(item.title)}</h3>
                       <p className="mt-1 text-brand-2">{t(item.org)}</p>
                     </div>
-                    <span className="rounded-full border border-line bg-white/5 px-4 py-1.5 font-mono text-sm text-mist">{t(item.period)}</span>
+                    {item.period && <span className="rounded-full border border-line bg-white/5 px-4 py-1.5 font-mono text-sm text-mist">{t(item.period)}</span>}
                   </div>
                   <ul className="space-y-3">
                     {item.points[lang].map((p, pi) => (

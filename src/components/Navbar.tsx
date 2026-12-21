@@ -5,6 +5,7 @@ import { Languages, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { ui } from "@/lib/content";
 import { useLang } from "./providers/lang";
+import { ThemeToggle } from "./ui/ThemeToggle";
 
 const links = ["about", "skills", "experience", "projects", "contact"] as const;
 
@@ -76,6 +77,7 @@ export function Navbar() {
         </ul>
 
         <div className="flex items-center gap-2">
+          <ThemeToggle />
           <button
             onClick={toggle}
             className="flex items-center gap-1.5 rounded-full border border-line px-3 py-2 text-xs font-medium text-mist transition hover:border-brand/60 hover:text-white"

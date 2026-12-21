@@ -13,7 +13,7 @@ const code = `const developer = {
   name: "Baleegh Al-Soriehy",
   stack: ["Next.js", "TypeScript", "Prisma"],
   focus: "fast, scalable products",
-  openToWork: true,
+  loves: "clean code",
 };
 
 await developer.ship(yourIdea);`;
@@ -91,18 +91,6 @@ export function Hero() {
 
       <motion.div style={{ y, opacity }} className="relative mx-auto grid w-full max-w-6xl items-center gap-14 px-6 lg:grid-cols-[1.25fr_1fr]">
         <div>
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.3 }}
-            className="mb-7 inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-1.5 text-sm text-emerald-300"
-          >
-            <span className="relative flex size-2">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex size-2 rounded-full bg-emerald-400" />
-            </span>
-            {t(ui.hero.available)}
-          </motion.div>
 
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 0.4 }} className="mb-3 text-lg text-mist">
             {t(ui.hero.hello)}

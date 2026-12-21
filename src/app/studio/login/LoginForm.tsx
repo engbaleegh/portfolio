@@ -29,7 +29,7 @@ export function LoginForm() {
         </button>
       </label>
       {state?.error && <p className="mt-3 text-sm text-rose-300">{state.error === "Wrong password." ? "كلمة المرور غير صحيحة" : "محاولات كثيرة، حاول لاحقاً"}</p>}
-      <button disabled={pending} className="mt-6 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-l from-brand to-brand-2 py-3.5 font-semibold disabled:opacity-60">
+      <button disabled={pending} className="mt-6 flex w-full items-center justify-center gap-2 rounded-2xl bg-gradient-to-l from-brand to-brand-2 py-3.5 font-semibold text-[#fff] disabled:opacity-60">
         {pending && <Loader2 className="size-4 animate-spin" />} دخول
       </button>
     </form>

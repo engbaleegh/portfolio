@@ -10,6 +10,7 @@ import { Projects } from "@/components/sections/Projects";
 import { Skills } from "@/components/sections/Skills";
 import { CursorGlow } from "@/components/ui/CursorGlow";
 import { ScrollProgress } from "@/components/ui/ScrollProgress";
+import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import { profile, skillGroups } from "@/lib/content";
 import { getCachedProjects } from "@/lib/projects";
 import { siteUrl } from "@/lib/site";
@@ -24,7 +25,7 @@ export default async function Home() {
     jobTitle: "Full Stack Developer",
     url: siteUrl,
     email: `mailto:${profile.email}`,
-    address: { "@type": "PostalAddress", addressLocality: "Riyadh", addressCountry: "SA" },
+    address: { "@type": "PostalAddress", addressCountry: "SA" },
     sameAs: [profile.linkedin, profile.github],
     alumniOf: { "@type": "CollegeOrUniversity", name: "Ibb University" },
     knowsAbout: skillGroups.flatMap((g) => g.items),
@@ -46,6 +47,7 @@ export default async function Home() {
         <Contact />
       </main>
       <Footer />
+      <WhatsAppButton />
     </LangProvider>
   );
 }
